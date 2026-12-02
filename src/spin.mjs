@@ -123,7 +123,7 @@ ${verdict}
 
 The code${git ? ' and its git history are' : ' is'} gone. This file is all that's left.
 ${remotes}
-Play again: \`npx vibe-roulette\`
+Play again: \`npx github:strikkerpt/vibe-roulette\`
 `;
 }
 

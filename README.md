@@ -7,10 +7,10 @@ Presenting Vibe Roulette, the Russian Roulette version for vibe coders. Arm a pr
 Works in git repos and in plain folders you're just playing around in. Only the armed project is affected. Nothing else on your computer is touched. I want to make your heart skip a beat, not stop completely!
 
 ## How does it work?
-You can simply run the following command in your project folder to arm it:
+It's not on npm, so you run it straight from GitHub with `npx github:strikkerpt/vibe-roulette`. Run it in your project folder to arm it:
 
 ```
-$ npx vibe-roulette
+$ npx github:strikkerpt/vibe-roulette
 
   🔫 Vibe Roulette  v0.1.0
   Project:   ~/code/my-app
@@ -36,9 +36,9 @@ Then open your agent and vibe as usual:
 
 | Command | What it does |
 | --- | --- |
-| `npx vibe-roulette` | Arm the current project (same as `arm`) |
-| `npx vibe-roulette status` | Odds, survival streak, chance of dying soon |
-| `npx vibe-roulette disarm` | Remove everything vibe-roulette added |
+| `npx github:strikkerpt/vibe-roulette` | Arm the current project (same as `arm`) |
+| `npx github:strikkerpt/vibe-roulette status` | Odds, survival streak, chance of dying soon |
+| `npx github:strikkerpt/vibe-roulette disarm` | Remove everything vibe-roulette added |
 
 Options for `arm`:
 

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // vibe-roulette CLI: arm, disarm and inspect a project.
 //
-//   npx vibe-roulette            arm the current project (same as `arm`)
-//   npx vibe-roulette status     show odds and how many prompts you survived
-//   npx vibe-roulette disarm     remove everything vibe-roulette added
+//   npx github:strikkerpt/vibe-roulette            arm the current project (same as `arm`)
+//   npx github:strikkerpt/vibe-roulette status     show odds and how many prompts you survived
+//   npx github:strikkerpt/vibe-roulette disarm     remove everything vibe-roulette added
 
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
@@ -188,7 +188,7 @@ async function arm(args) {
   for (const f of VENDORED) fs.copyFileSync(path.join(pkgDir, 'src', f), path.join(markerDir, f));
   fs.writeFileSync(path.join(markerDir, 'README.txt'),
     'This project is armed with vibe-roulette. Every agent prompt has a chance of deleting it.\n' +
-    'Run `npx vibe-roulette disarm` to stop playing.\n');
+    'Run `npx github:strikkerpt/vibe-roulette disarm` to stop playing.\n');
 
   // Remove hooks for harnesses that are no longer selected on a re-arm.
   const created = new Set(previous?.created ?? []);
@@ -246,7 +246,7 @@ function status() {
       log(dim('\n(Your terminal may still point at the old folder. Run `cd .` to see gg.md.)'));
       return;
     }
-    log('Not armed. Run `npx vibe-roulette` to arm this project.');
+    log('Not armed. Run `npx github:strikkerpt/vibe-roulette` to arm this project.');
     return;
   }
   log(bold(`🔫 ${state.name}`) + (state.dryRun ? yellow('  (dry run)') : ''));
@@ -264,9 +264,9 @@ function help() {
 Russian roulette for vibe coding: every prompt might delete your project.
 
 ${bold('Usage')}
-  npx vibe-roulette [arm] [options]   Arm the current project (git repo or plain folder)
-  npx vibe-roulette status            Show odds and your survival streak
-  npx vibe-roulette disarm            Remove everything vibe-roulette added
+  npx github:strikkerpt/vibe-roulette [arm] [options]   Arm the current project (git repo or plain folder)
+  npx github:strikkerpt/vibe-roulette status            Show odds and your survival streak
+  npx github:strikkerpt/vibe-roulette disarm            Remove everything vibe-roulette added
 
 ${bold('Options for arm')}
   --odds <n>        1-in-n chance per prompt (default 6)
