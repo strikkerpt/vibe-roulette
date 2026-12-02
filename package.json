@@ -1,0 +1,44 @@
+{
+  "name": "vibe-roulette",
+  "version": "0.1.0",
+  "description": "Russian roulette for vibe coding. Every prompt has a 1 in 6 chance of deleting your project.",
+  "type": "module",
+  "bin": {
+    "vibe-roulette": "bin/vibe-roulette.mjs"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strikkerpt/vibe-roulette.git"
+  },
+  "homepage": "https://github.com/strikkerpt/vibe-roulette#readme",
+  "bugs": {
+    "url": "https://github.com/strikkerpt/vibe-roulette/issues"
+  },
+  "author": "strikkerpt (https://github.com/strikkerpt)",
+  "keywords": [
+    "vibe-coding",
+    "claude-code",
+    "copilot",
+    "cursor",
+    "codex",
+    "gemini-cli",
+    "hooks",
+    "game"
+  ],
+  "license": "MIT"
+}
